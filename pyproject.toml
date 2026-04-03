@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ollamcp"
+version = "0.1.0"
+description = "Bridge Ollama models to MCP tool servers — local agentic workflows without the cloud"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Brais Revalderia", email = "orevalderia@gmail.com"}]
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.27.0",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+ollamcp = "ollamcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

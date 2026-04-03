@@ -1,0 +1,15 @@
+{
+  "model": "qwen2.5:7b",
+  "ollamaHost": "http://localhost:11434",
+  "systemPrompt": "You are a helpful assistant with access to tools. Use them when appropriate to answer questions accurately.",
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"]
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    }
+  }
+}
